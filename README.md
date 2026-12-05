@@ -1,7 +1,7 @@
 <h1 align="center">Cristóbal Vera Pinilla</h1>
 <p align="center">
   Desarrollador Full-Stack · Analista Programador Computacional (Duoc UC)<br>
-  Viña del Mar, Chile · Disponible para trabajo remoto o híbrido
+  Viña del Mar, Chile · Disponible para trabajo remoto, híbrido o presencial
 </p>
 
 <p align="center">
