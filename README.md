@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="mailto:cri.ve.pi@gmail.com">Correo</a> ·
-  <a href="https://www.linkedin.com/in/TU-USUARIO/">LinkedIn</a>
+  <a href="[https://www.linkedin.com/in/TU-USUARIO/](https://www.linkedin.com/in/cristobal-vera-pinilla-x996/)">LinkedIn</a>
 </p>
 
 ---
